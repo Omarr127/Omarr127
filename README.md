@@ -16,7 +16,7 @@
 
 Senior **Computer and Communication Engineering student at Zewail University of Science and Technology**, graduating in July 2027. Interested in applying AI across different engineering fields and building intelligent systems.
 
-- 🤖 **Artificial Intelligence:** Machine Learning, Deep Learning, Generative AI, Computer Vision, and Reinforcement Learning.
+- 🤖 **Artificial Intelligence:** Machine Learning, Deep Learning, Computer Vision, and Generative AI.
 - 📡 **Intelligent Communication Systems:** Wireless Communications, 5G/6G, Digital Signal Processing, and AI-driven Networks.
 - ⚡ **Embedded & Digital Systems:** Edge AI, Embedded AI, Hardware Acceleration, and Autonomous Systems.
 - 💻 **Computer & Network Systems:** Network Engineering, Network Security, Distributed Systems, and Software Engineering.
