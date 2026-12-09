@@ -151,7 +151,7 @@ I am a senior **Communication and Computer Engineering student at Zewail City of
 
 # 📌 Featured Projects
 
-🤖 Local Software Testing Agent
+## 🤖Local software testing agent
 
 **Generative AI + Agentic AI + Computer Vision + Software Engineering**
 
