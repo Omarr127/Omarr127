@@ -25,6 +25,12 @@ I am a senior **Communication and Computer Engineering student at Zewail City of
 
 # 💼 Experience
 
+## 🚗 Automotive Embedded Systems Intern — Siemens
+
+- Gaining practical experience in automotive embedded software engineering.
+- Exploring AUTOSAR architecture, real-time embedded systems, and automotive cybersecurity.
+- Learning about AI applications in autonomous driving systems.
+
 ## 🧠 Generative AI R&D Intern — ITIDA 
 
 - Working on **Generative AI, Large Language Models (LLMs), and Agentic AI applications**
@@ -32,16 +38,7 @@ I am a senior **Communication and Computer Engineering student at Zewail City of
 - Exploring modern AI technologies for building intelligent and automated systems
 
 ---
-
-## 🤖 Machine Learning Intern — National Telecommunication Institute (NTI)
-
-- Developed machine learning workflows using **Python and data science libraries**
-- Applied machine learning algorithms, data preprocessing, feature engineering, and model evaluation techniques
-- Built predictive models and analyzed performance using practical datasets
-
----
-
-## 🗄️ Database Administrator Intern — iScore
+## 🗄️ Software Engineer Intern — iScore
 
 - Worked with **Oracle Database**, SQL queries, and database management workflows
 - Supported data organization, validation, and database backup operations
@@ -154,25 +151,24 @@ I am a senior **Communication and Computer Engineering student at Zewail City of
 
 # 📌 Featured Projects
 
-🤖 **Agentic AI Resarch Assistant**
+🤖 Local Software Testing Agent
 
-**Agentic AI + LLMs + LangGraph + Tool Calling**
+**Generative AI + Agentic AI + Computer Vision + Software Engineering**
 
-A modular AI agent designed to reason, use external tools, maintain memory, and execute multi-step tasks.
+An AI-powered software testing agent that automates web application testing through browser interaction and visual understanding.
 
 Features:
-
-- ReAct-based agentic reasoning
-- Dynamic tool calling and workflow routing
-- Web search, weather API, and safe code evaluation
-- Short-term and persistent memory
-- Multi-provider LLM support
+- Automated test generation and execution
+- Visual UI analysis using Qwen2.5-VL 7B
+- Browser automation and dynamic tool integration
+- Self-healing test workflows with retries and replanning
+- Reusable test script generation
 
 Technologies:
 
-`Python` `LangChain` `LangGraph` `ReAct` `OpenAI` `Anthropic` `Google`
+`Python` `Qwen2.5-VL` `Ollama` `LangGraph` `LangChain` `Computer Vision` `Browser Automation`
 
-🔗 [View Repository](https://github.com/Omarr127/Agentic-Ai-tool-using-LLM.git)
+🔗 [View Repository](https://github.com/Omarr127/Software_Tesitng_Agent.git)
 
 
 ## 🤖AI-Powered Autonomous Navigation Robot
@@ -221,33 +217,26 @@ Technologies:
 
 ---
 
- ## 🛡️ AI-Based Network Traffic Classification System
 
-**Machine Learning + Network Security**
+## ⚡ Energy AI Optimizer
 
-An AI-based intrusion detection system that analyzes network traffic data to classify normal and malicious activities.
+**Machine Learning + Energy Optimization + Timeseries Forecasting**
 
-Features:
+An AI-powered energy optimization system developed  to forecast electricity demand and optimize energy management for a residential system integrating solar PV, battery storage, and grid electricity.
 
-- Network traffic preprocessing and feature engineering
-- Machine learning-based intrusion detection
-- Classification of normal traffic and cyberattack categories
-- Comparison of multiple ML algorithms
-- Model evaluation and performance analysis
+**Features:**
+- Electricity demand forecasting using LightGBM
+- Solar PV generation and electricity consumption analysis
+- Integration of weather conditions and electricity tariffs
+- Battery charging and discharging optimization
+- 96-step energy dispatch optimization
+- Model evaluation using NRMSE and forecasting performance metrics
 
-Implemented Models:
+**Technologies:**
+`Python` `LightGBM` `Scikit-learn` `Pandas` `NumPy` `Machine Learning` `Energy Optimization` `Renewable Energy` `Solar PV` `Battery Storage`
 
-- Multi-Layer Perceptron (MLP)
-- XGBoost
-- Decision Tree
-- K-Nearest Neighbors (KNN)
-- Naive Bayes
+🔗 [View Repository](https://github.com/Omarr127/Energy-AI-Optimizer.git)
 
-Technologies:
-
-`Python` `Scikit-learn` `TCP/IP` `Network Protocols`  `Wireshark` `Intrusion Detection Systems (IDS)` `Network Traffic Analysis`
-
-🔗 [View Repository](https://github.com/Omarr127/AI-Based-Network-Traffic-Classification.git)
 
 ## 🧑‍🎓 Smart Student Performance Prediction System
 
