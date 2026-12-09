@@ -14,14 +14,17 @@
 
 # 🚀 About Me
 
-I am a senior **Communication and Computer Engineering student at Zewail City of Science and Technology**, interested in developing intelligent systems that combine **Network & Communication Systems, Artificial Intelligence, Embedded AI, and Software Engineering**.
 
-- 📡 Interested in **telecommunication systems, wireless networks, 5G/6G technologies, IoT, digital communications, and AI-driven communication systems**
-- 🌐 Experienced in **network systems, communication projects, end-to-end machine learning workflows, computer vision applications, and AI-driven solutions**
-- 💻 Experienced in **software engineering, backend development, and designing practical engineering solutions**
-- 🤖 Built projects involving **AI systems, communication networks, embedded AI, and autonomous applications**
-- 🌱 Currently improving my skills in **Generative AI, AI deployment, Edge AI, and AI integration with communication networks**
-- 🎯 Open to opportunities in **Telecommunications, Network Engineering, AI/ML, Software Engineering, and Embedded AI**
+Senior **Computer and Communication Engineering student at Zewail University of Science and Technology**, graduating in July 2027. Interested in applying AI across different engineering fields and building intelligent systems.
+
+- 🤖 **Artificial Intelligence:** Machine Learning, Deep Learning, Generative AI, Computer Vision, and Reinforcement Learning.
+- 📡 **Intelligent Communication Systems:** Wireless Communications, 5G/6G, Digital Signal Processing, and AI-driven Networks.
+- ⚡ **Embedded & Digital Systems:** Edge AI, Embedded AI, Hardware Acceleration, and Autonomous Systems.
+- 💻 **Computer & Network Systems:** Network Engineering, Network Security, Distributed Systems, and Software Engineering.
+- 🎓 **Graduation Project:** Siemens-sponsored HIL Testbed for Autonomous Motion Planning with Edge AI Acceleration, combining Reinforcement Learning and Computer Vision .
+- 🏆 **ECPC Egypt National Finalist 2025:** Ranked 43rd among 2,000+ participants (Top 2.2%).
+
+
 
 # 💼 Experience
 
